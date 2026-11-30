@@ -1,5 +1,7 @@
 # RoadInsight AI
 AI-powered analytics for German road accident data. Ask questions in plain English and get answers from Destatis and Unfallatlas statistics, powered by FastAPI, PostgreSQL, React and an LLM.
+
+
 **Topic:** Open Data Integration with Accidents in Germany  
 **Stack:** PostgreSQL · FastAPI · React · Ollama (llama3)  
 **Live demo:** https://german-analytic-ai-platform.vercel.app
